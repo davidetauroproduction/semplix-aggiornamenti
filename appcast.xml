@@ -3,6 +3,25 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.3.4</title>
+            <pubDate>Mon, 30 Nov 2026 15:25:20 +0100</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Invita gli amici Semplix agli eventi: lo ricevono nella campanella e, se accettano, lo trovano nel loro calendario (mai prezzi o acconti)</li>
+<li>Compenso per chi inviti, anche solo con l'email: va da solo nella sua scheda in Collaboratori</li>
+<li>Collaboratori più chiari: «I miei collaboratori» e «Amici Semplix», con il tuo codice e chi ti deve cosa</li>
+<li>Campanella con due schede, «Per te» e «Novità», e le notifiche ora si possono eliminare</li>
+<li>Barra in alto più semplice: il tuo account nel menu laterale, ricerca e «＋ Nuovo» allineati, riepilogo ✨ a un clic</li>
+<li>Riepilogo della settimana più giusto: tiene conto del tipo di lavoro e dei tuoi tempi</li>
+<li>«Primi passi» in Oggi per chi inizia, filtro «In consegna entro 7 giorni» in Lavori e Cassa con «Uscite»</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.4.dmg" length="6538047" type="application/octet-stream" sparkle:edSignature="AqpemYB4B9/Mx7LIv7e9aGN+HkuFwOU6o0Ek8XA+2SpDIfYNSLjQaKFITX5Lt/H7IARb3dceyYKSL9ejOH7ADw=="/>
+        </item>
+        <item>
             <title>1.3.3</title>
             <pubDate>Tue, 24 Nov 2026 13:33:47 +0100</pubDate>
             <sparkle:version>36</sparkle:version>
@@ -72,25 +91,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.0.dmg" length="5938614" type="application/octet-stream" sparkle:edSignature="QuqaHVdlJY2TjLyfvyWTAqMYyT0OGzqgxJbzCFaZi1hT9cdbqlbN0dclosvn8f8xirwKaSJddak7Ae+dga6DBA=="/>
-        </item>
-        <item>
-            <title>1.2.10</title>
-            <pubDate>Wed, 18 Nov 2026 03:13:25 +0100</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.2.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Collegamenti: tocchi il nome di chi ti ha collegato e si apre la sua scheda, con foto, lavoro e telefono se lo condivide. Accettare una richiesta non aggiunge più nessuno da solo: poi scegli tu se aggiungerlo ai collaboratori, e se hai già qualcuno con lo stesso nome Semplix ti chiede se è lui.</li>
-<li>I pagamenti dei collaboratori collegati ti arrivano in pochi secondi.</li>
-<li>Inviti agli eventi: partono da soli, con i pulsanti Sì / No / Forse. Alle tue email arriva l'evento completo, agli altri solo titolo, data, luogo e servizi.</li>
-<li>Email a box nei campi Invita, Impostazioni e preventivi; suggerimenti con le email che usi di più.</li>
-<li>Email vere: le email temporanee e gli indirizzi inesistenti non sono accettati.</li>
-<li>Anteprima del preventivo adattata alla finestra, con zoom (⌘ + rotellina, pizzico, spazio per tornare).</li>
-<li>Menu del tasto destro, tendine e conferme ora nello stile di Semplix.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.2.10.dmg" length="5904595" type="application/octet-stream" sparkle:edSignature="PhWeshEfltDnl+GYbIQ+/rg/bnHl6ot+SVam2yX0RYayZG5bJHyToW2AcIQKKHZmdQSd2RbzsLFGYa5ChYwUDA=="/>
         </item>
     </channel>
 </rss>
