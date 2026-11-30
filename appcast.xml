@@ -3,6 +3,23 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.3.5</title>
+            <pubDate>Mon, 30 Nov 2026 19:20:02 +0100</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Plix, il tuo assistente in basso a destra: scrivigli, parlagli o mandagli una foto e prepara eventi, lavori, incassi e preventivi</li>
+<li>Passaggio tra le sezioni più rapido: il menu risponde subito al clic</li>
+<li>Elenchi di Lavori, Cassa, Clienti e Preventivi più leggeri da aprire</li>
+<li>Il pulsante ✨ apre subito il riepilogo della settimana scorsa</li>
+<li>Animazioni di entrata più brevi e senza sfocatura</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.5.dmg" length="6712089" type="application/octet-stream" sparkle:edSignature="lyY+QoTol9kne+1NJyWXcs0/RnVYpfQnozQVPtpBqNIQAg36CntdeZAJghpJZgi/oD+HRu8QP2DDrwHmgML5DQ=="/>
+        </item>
+        <item>
             <title>1.3.4</title>
             <pubDate>Mon, 30 Nov 2026 15:25:20 +0100</pubDate>
             <sparkle:version>37</sparkle:version>
@@ -75,22 +92,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.1.dmg" length="6078728" type="application/octet-stream" sparkle:edSignature="tl1Jk9BZDfgdsPk2D83WjEPhDrkOhR7oVziXs2hL5ILxTusmN7e7Ww8Qr4gRzYxNjmtAD/5HRm1ZpdD9Y4vpCA=="/>
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Wed, 18 Nov 2026 11:29:29 +0100</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Nuova schermata di accesso, più moderna: campi grandi, «Ricorda la mia email» e un riquadro con le novità di Semplix.</li>
-<li>Recupero della password più semplice: il codice di 6 cifre si scrive nelle sue caselle, poi scegli la nuova password.</li>
-<li>Registrazione rinnovata: scegli i tuoi lavori con un clic (anche più di uno), come userai Semplix e, se ce l'hai, il coupon.</li>
-<li>Le scelte da elenco, i segmenti e i pulsanti − + ora sono nello stile di Semplix.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.0.dmg" length="5938614" type="application/octet-stream" sparkle:edSignature="QuqaHVdlJY2TjLyfvyWTAqMYyT0OGzqgxJbzCFaZi1hT9cdbqlbN0dclosvn8f8xirwKaSJddak7Ae+dga6DBA=="/>
         </item>
     </channel>
 </rss>
