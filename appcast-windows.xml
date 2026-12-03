@@ -3,6 +3,15 @@
   <channel>
     <title>Semplix per Windows</title>
     <item>
+      <title>Semplix 1.0.9</title>
+      <pubDate>Thu, 03 Dec 2026 15:32:14 +0100</pubDate>
+      <sparkle:version>1.0.9</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Meeting: in «Nuovo evento» scegli Lavoro o Meeting; un meeting va solo nel calendario, senza lavori né incassi, e con «Trasformalo in lavoro» diventa un lavoro quando il cliente conferma</li><li>Plix, il tuo assistente in basso a destra: chiedi di creare eventi, lavori o incassi e conferma la scheda</li><li>Inviti agli amici Semplix con il loro compenso, «Dettagli» e «Non partecipo più»</li><li>I lavori creati da un evento compaiono 2 ore dopo la fine dell&#x27;evento e lo seguono se lo sposti</li><li>Calendario: «Cerca eventi…» e icone nuove in tutta l&#x27;app</li><li>Cassa più chiara: «Saldo incassato» del mese e il riquadro degli eventi con il previsto</li><li>Tutorial: si va solo avanti, indietro o si salta, senza aprire altro per sbaglio</li><li>Clienti: «Annulla» dopo un&#x27;eliminazione rimette subito il cliente in elenco</li><li>Mesi sempre con la maiuscola e tante piccole correzioni</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Semplix-1.0.9-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="5waHlGem1BPDGXJSyBrdqe1PS6wXTYrJeQiJu6TxpSBAghe2PjnAcg7T/dPIobbhZlE4dSn1krQ5Eqk1g9UZAQ==" length="46648394" />
+    </item>
+    <item>
       <title>Semplix 1.0.8</title>
       <pubDate>Tue, 24 Nov 2026 13:29:55 +0100</pubDate>
       <sparkle:version>1.0.8</sparkle:version>
