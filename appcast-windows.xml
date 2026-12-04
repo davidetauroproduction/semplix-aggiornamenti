@@ -3,6 +3,15 @@
   <channel>
     <title>Semplix per Windows</title>
     <item>
+      <title>Semplix 1.0.10</title>
+      <pubDate>Fri, 04 Dec 2026 12:07:16 +0100</pubDate>
+      <sparkle:version>1.0.10</sparkle:version>
+      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>• Orari degli eventi uguali tra Semplix e il sito: se sposti un evento nel calendario, anche il sito mostra subito il nuovo orario (prima poteva tornare all&#x27;orario vecchio)</li><li>• Dal sito puoi modificare gli eventi del calendario del computer: titolo, giorno, orario e luogo</li><li>• Il sito si aggiorna pochi secondi dopo ogni modifica del calendario</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Semplix-1.0.10-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="bmVoYaqcYT2DenW8DKfKJ6he2UkMS4G9ifyv1bzVLrYlsfVQhNzuDEmlqVhqtEv/aCh83tyf4/6sFCGH/ytGCA==" length="46652023" />
+    </item>
+    <item>
       <title>Semplix 1.0.9</title>
       <pubDate>Thu, 03 Dec 2026 15:32:14 +0100</pubDate>
       <sparkle:version>1.0.9</sparkle:version>
