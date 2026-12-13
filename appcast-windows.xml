@@ -3,6 +3,15 @@
   <channel>
     <title>Semplix per Windows</title>
     <item>
+      <title>Semplix 1.1.0</title>
+      <pubDate>Mon, 14 Dec 2026 00:17:23 +0100</pubDate>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Riepiloghi a storie rifatti: un colore per pagina, soldi entrati, clienti, podio dei tipi di lavoro e collaboratori, con il riassunto finale da salvare o copiare</li><li>Oggi › Riepiloghi con copertine colorate</li><li>Menu laterale: logo in alto e account in fondo, con la tendina che si apre verso l&#x27;alto</li><li>Tendina dell&#x27;account più compatta, con Tema ed Esci in fondo</li><li>Campanella a elenco unico, con i promemoria «Scade oggi» e «Fatture da emettere»</li><li>Calendario: riquadro del giorno rinnovato, con le consegne e le cose in programma</li><li>Impostazioni › Piano e abbonamento più chiaro</li><li>Nuova icona per aprire e chiudere il menu laterale</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Semplix-1.1.0-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="6fZk9H0/UICsFv3T18X7cCOczSPHfIV2NQy+STBaBAFoRRo6ZXs6rWTuvlfXGHPjq39wo8p31ck7LnrsA1QHDw==" length="46675729" />
+    </item>
+    <item>
       <title>Semplix 1.0.10</title>
       <pubDate>Fri, 04 Dec 2026 12:07:16 +0100</pubDate>
       <sparkle:version>1.0.10</sparkle:version>
