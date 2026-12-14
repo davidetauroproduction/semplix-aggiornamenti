@@ -3,6 +3,19 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.3.10</title>
+            <pubDate>Mon, 14 Dec 2026 13:29:04 +0100</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.3.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>In Impostazioni › Generale il pulsante «Verifica licenza ora» ora mostra l'attesa e poi il risultato: «Licenza verificata alle …» oppure un avviso se manca internet.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.10.dmg" length="7491165" type="application/octet-stream" sparkle:edSignature="UV38Eei53ELOov4BhmW+ylBOSXen0SGuap7+wetuiupYBjmwgzTulwtiZVsLTDwrjR5TTDt29ldKXx04KN0hAQ=="/>
+        </item>
+        <item>
             <title>1.3.9</title>
             <pubDate>Mon, 14 Dec 2026 01:25:15 +0100</pubDate>
             <sparkle:version>43</sparkle:version>
@@ -67,23 +80,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.6.dmg" length="7365855" type="application/octet-stream" sparkle:edSignature="nwf7dFubIW1EkBwIHPHabfeFdsBiw2SFJ3ChCtwaspGKKH/j+k27+abw6xEBK6ztq11j7bAFPpH/Fk2Pw/1aDg=="/>
-        </item>
-        <item>
-            <title>1.3.5</title>
-            <pubDate>Mon, 30 Nov 2026 19:20:02 +0100</pubDate>
-            <sparkle:version>38</sparkle:version>
-            <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Plix, il tuo assistente in basso a destra: scrivigli, parlagli o mandagli una foto e prepara eventi, lavori, incassi e preventivi</li>
-<li>Passaggio tra le sezioni più rapido: il menu risponde subito al clic</li>
-<li>Elenchi di Lavori, Cassa, Clienti e Preventivi più leggeri da aprire</li>
-<li>Il pulsante ✨ apre subito il riepilogo della settimana scorsa</li>
-<li>Animazioni di entrata più brevi e senza sfocatura</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.5.dmg" length="6712089" type="application/octet-stream" sparkle:edSignature="lyY+QoTol9kne+1NJyWXcs0/RnVYpfQnozQVPtpBqNIQAg36CntdeZAJghpJZgi/oD+HRu8QP2DDrwHmgML5DQ=="/>
         </item>
     </channel>
 </rss>
