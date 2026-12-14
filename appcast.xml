@@ -3,6 +3,20 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.3.9</title>
+            <pubDate>Mon, 14 Dec 2026 01:25:15 +0100</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.3.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Ora puoi abbonarti a Semplix direttamente dall'app: 12,99 € al mese o 119,88 € all'anno, pagamento sicuro con Stripe</li>
+<li>Prezzo finale, senza costi aggiuntivi; i codici regalo continuano a funzionare</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.9.dmg" length="7488910" type="application/octet-stream" sparkle:edSignature="kx8LIPTfKNZnBA6aNJ/mqSGgn0qUV5PRakI7xTJm9slDY6eEqz1y+oHSj219ZW/iWFjl6dQogZ9dTlzLMRoTBg=="/>
+        </item>
+        <item>
             <title>1.3.8</title>
             <pubDate>Mon, 14 Dec 2026 00:21:31 +0100</pubDate>
             <sparkle:version>42</sparkle:version>
@@ -70,25 +84,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.5.dmg" length="6712089" type="application/octet-stream" sparkle:edSignature="lyY+QoTol9kne+1NJyWXcs0/RnVYpfQnozQVPtpBqNIQAg36CntdeZAJghpJZgi/oD+HRu8QP2DDrwHmgML5DQ=="/>
-        </item>
-        <item>
-            <title>1.3.4</title>
-            <pubDate>Mon, 30 Nov 2026 15:25:20 +0100</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Invita gli amici Semplix agli eventi: lo ricevono nella campanella e, se accettano, lo trovano nel loro calendario (mai prezzi o acconti)</li>
-<li>Compenso per chi inviti, anche solo con l'email: va da solo nella sua scheda in Collaboratori</li>
-<li>Collaboratori più chiari: «I miei collaboratori» e «Amici Semplix», con il tuo codice e chi ti deve cosa</li>
-<li>Campanella con due schede, «Per te» e «Novità», e le notifiche ora si possono eliminare</li>
-<li>Barra in alto più semplice: il tuo account nel menu laterale, ricerca e «＋ Nuovo» allineati, riepilogo ✨ a un clic</li>
-<li>Riepilogo della settimana più giusto: tiene conto del tipo di lavoro e dei tuoi tempi</li>
-<li>«Primi passi» in Oggi per chi inizia, filtro «In consegna entro 7 giorni» in Lavori e Cassa con «Uscite»</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.4.dmg" length="6538047" type="application/octet-stream" sparkle:edSignature="AqpemYB4B9/Mx7LIv7e9aGN+HkuFwOU6o0Ek8XA+2SpDIfYNSLjQaKFITX5Lt/H7IARb3dceyYKSL9ejOH7ADw=="/>
         </item>
     </channel>
 </rss>
