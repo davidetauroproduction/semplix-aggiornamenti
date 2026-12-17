@@ -3,6 +3,23 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.3.11</title>
+            <pubDate>Thu, 17 Dec 2026 13:00:06 +0100</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.3.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Nuovo piano Team: un solo abbonamento per te e chi lavora con te, da 2 a 25 persone, con prezzo che scende a ogni scalino.</li>
+<li>«Il mio team» nel menu dell'account: aggiungi le persone con nome, email, lavoro e permesso (Membro o Amministrazione).</li>
+<li>Chi inviti riceve un'email con «Entra nel team»: sceglie la password e la licenza si attiva da sola.</li>
+<li>Alla registrazione puoi dire se lavori da solo o con un team e vedere subito quanto costa.</li>
+<li>Più di 25 persone? «Scrivici» apre il modulo dedicato su mysemplix.com.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.11.dmg" length="7610483" type="application/octet-stream" sparkle:edSignature="jDynRpkb0GzPvA3yjKBHcMJhtj6ggLTJh5zjvGxT9eS4xZQkS/VcSdo4WmE5CXv9n0ZGfW0qIYlB7xXoJXKNDQ=="/>
+        </item>
+        <item>
             <title>1.3.10</title>
             <pubDate>Mon, 14 Dec 2026 13:29:04 +0100</pubDate>
             <sparkle:version>44</sparkle:version>
@@ -60,26 +77,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.7.dmg" length="7380285" type="application/octet-stream" sparkle:edSignature="3HXU/dcH+UoF7DLZsyS6YhJ4E6hSi9d2GJbnMf+Uxwrw/AtuYD2JN1YDD7hYb7rLl6xey2L49V2z9J/Msrs4Bw=="/>
-        </item>
-        <item>
-            <title>1.3.6</title>
-            <pubDate>Thu, 03 Dec 2026 16:01:37 +0100</pubDate>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.3.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Meeting: in Nuovo evento scegli Lavoro o Meeting. Il meeting non crea lavori né incassi e si trasforma in lavoro con un clic</li>
-<li>I lavori in programma compaiono 2 ore dopo la fine dell'evento e lo seguono se cambi data o orario</li>
-<li>Calendario: «Cerca eventi…» per trovare subito un appuntamento</li>
-<li>Gli eventi del calendario si possono eliminare anche dal sito</li>
-<li>Cassa più chiara: «Saldo incassato» e quanto valgono i lavori del mese</li>
-<li>Clienti: ora si possono eliminare (con Annulla)</li>
-<li>Tutorial: mentre è aperto funzionano solo Salta, Indietro e Avanti, anche con le frecce</li>
-<li>Nomi dei mesi sempre con la maiuscola</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.6.dmg" length="7365855" type="application/octet-stream" sparkle:edSignature="nwf7dFubIW1EkBwIHPHabfeFdsBiw2SFJ3ChCtwaspGKKH/j+k27+abw6xEBK6ztq11j7bAFPpH/Fk2Pw/1aDg=="/>
         </item>
     </channel>
 </rss>
