@@ -3,6 +3,25 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.4.0</title>
+            <pubDate>Tue, 22 Dec 2026 13:37:55 +0100</pubDate>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Semplix ha un nuovo look: tutte le pagine ridisegnate, più chiare e coordinate di giorno e di notte</li>
+<li>Le schede di lavori, preventivi, collaboratori e clienti si aprono accanto all'elenco, senza perdere il punto</li>
+<li>Calendario nuovo: le consegne si riconoscono subito e a destra vedi il giorno scelto, le ore libere e i prossimi giorni</li>
+<li>Preventivi: «Da sollecitare» ti ricorda chi non ha risposto, con il messaggio già pronto per WhatsApp o email</li>
+<li>Collaboratori: «Segna pagati» salda in un clic tutto quello che devi a una persona</li>
+<li>Riepilogo della settimana più animato, notifiche e chat di Plix rinnovate, account in alto a destra</li>
+<li>La guida riparte per tutti, così scopri dove si trova ogni cosa: puoi saltarla quando vuoi</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.4.0.dmg" length="7958444" type="application/octet-stream" sparkle:edSignature="p5ky5g1VmVZpb9qWQ2xJ9VhmFQzyppOTX745OJZmKiy+QzaTEyg3V422zL9UuoMFDkjkTXKsON7A/ZJf9eaCBA=="/>
+        </item>
+        <item>
             <title>1.3.12</title>
             <pubDate>Thu, 17 Dec 2026 18:43:07 +0100</pubDate>
             <sparkle:version>46</sparkle:version>
@@ -58,23 +77,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.9.dmg" length="7488910" type="application/octet-stream" sparkle:edSignature="kx8LIPTfKNZnBA6aNJ/mqSGgn0qUV5PRakI7xTJm9slDY6eEqz1y+oHSj219ZW/iWFjl6dQogZ9dTlzLMRoTBg=="/>
-        </item>
-        <item>
-            <title>1.3.8</title>
-            <pubDate>Mon, 14 Dec 2026 00:21:31 +0100</pubDate>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.3.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Nuovo riepilogo a storie: più colorato, con soldi entrati, cliente, lavori più fatti e collaboratori, da salvare o copiare come immagine</li>
-<li>Menu laterale rinnovato: logo del tuo studio in alto, il tuo account in basso con una tendina più semplice</li>
-<li>Campanella in un solo elenco: puoi eliminare le tue notifiche; avvisi per i lavori in scadenza oggi e le fatture da emettere</li>
-<li>Calendario: riquadro del giorno più chiaro, con ore libere, ora attuale e prossimi giorni; puoi nasconderlo</li>
-<li>Impostazioni › Piano e abbonamento più pulita e piccoli ritocchi alle icone</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.8.dmg" length="7489749" type="application/octet-stream" sparkle:edSignature="h6zq99Bj4WdBgNlp6DF+4xbxkf0IHJSKREjjmxFqiISfWauePV7DpzmNXfk/65PS+F5QrdROM5QU1qDQAha9Aw=="/>
         </item>
     </channel>
 </rss>
