@@ -3,6 +3,15 @@
   <channel>
     <title>Semplix per Windows</title>
     <item>
+      <title>Semplix 1.1.4</title>
+      <pubDate>Tue, 22 Dec 2026 15:23:54 +0100</pubDate>
+      <sparkle:version>1.1.4</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Nuovo stile su tutte le pagine: Oggi, Lavori, Calendario, Cassa, Preventivi, Collaboratori e Clienti</li><li>Account in alto a destra e Plix dentro la ricerca, con la chat rinnovata</li><li>Cassa: saldo del mese, valore dei lavori e clienti con chi deve ancora pagare in cima</li><li>Calendario: mese grande con i colori dei calendari e il riquadro del giorno</li><li>Riepilogo a scene, con l&#x27;indovinello del giorno più attivo</li><li>Preventivi: «Sollecita» per quelli in attesa; Collaboratori: «Segna pagati»</li><li>I lavori nati da un evento partono già dalla fase «Evento svolto»</li><li>Tutorial rinnovato, con la guida di Clienti</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Semplix-1.1.4-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="5rIqYUFpgjGLEp4wl1Gp1s/liW6dBiTFmY1TLFWF6jc/r8IBR5qiAmwS2gaqPV3qR7uwo9f91cg1qo/csXxOBg==" length="46751582" />
+    </item>
+    <item>
       <title>Semplix 1.1.3</title>
       <pubDate>Thu, 17 Dec 2026 19:02:37 +0100</pubDate>
       <sparkle:version>1.1.3</sparkle:version>
