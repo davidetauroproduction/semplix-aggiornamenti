@@ -3,6 +3,19 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.4.1</title>
+            <pubDate>Tue, 22 Dec 2026 15:29:12 +0100</pubDate>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>I lavori nati da un evento compaiono già sulla fase «Evento svolto»: da lì li sposti tu su «In lavorazione». Piccole correzioni.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.4.1.dmg" length="7960828" type="application/octet-stream" sparkle:edSignature="jrOivhFSi/xVsFSduHEx7ja5vXHKVFmWQplrB9xthm0QY51UbCuLD4LYKZG3U8qESM9monIm8EGSbacgAq9bBw=="/>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Tue, 22 Dec 2026 13:37:55 +0100</pubDate>
             <sparkle:version>47</sparkle:version>
@@ -63,20 +76,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.10.dmg" length="7491165" type="application/octet-stream" sparkle:edSignature="UV38Eei53ELOov4BhmW+ylBOSXen0SGuap7+wetuiupYBjmwgzTulwtiZVsLTDwrjR5TTDt29ldKXx04KN0hAQ=="/>
-        </item>
-        <item>
-            <title>1.3.9</title>
-            <pubDate>Mon, 14 Dec 2026 01:25:15 +0100</pubDate>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.3.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>Ora puoi abbonarti a Semplix direttamente dall'app: 12,99 € al mese o 119,88 € all'anno, pagamento sicuro con Stripe</li>
-<li>Prezzo finale, senza costi aggiuntivi; i codici regalo continuano a funzionare</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.3.9.dmg" length="7488910" type="application/octet-stream" sparkle:edSignature="kx8LIPTfKNZnBA6aNJ/mqSGgn0qUV5PRakI7xTJm9slDY6eEqz1y+oHSj219ZW/iWFjl6dQogZ9dTlzLMRoTBg=="/>
         </item>
     </channel>
 </rss>
