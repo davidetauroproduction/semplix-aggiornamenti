@@ -3,6 +3,15 @@
   <channel>
     <title>Semplix per Windows</title>
     <item>
+      <title>Semplix 1.1.5</title>
+      <pubDate>Wed, 23 Dec 2026 15:57:38 +0100</pubDate>
+      <sparkle:version>1.1.5</sparkle:version>
+      <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Accesso e primo ingresso rinnovati: chiave di recupero più chiara, «Collega questo computer» anche più tardi</li><li>Impostazioni nuove: nove pagine con indice e ricerca</li><li>Lavori: bacheca a colonne per fase e nuova pagina del lavoro</li><li>Calendario: settimana a ore</li><li>Cassa: fatture da emettere con «Emessa» e «Non serve»</li><li>Preventivi: Statistiche al posto di Insight</li><li>Pannelli laterali più comodi e colore personalizzato su tutta l&#x27;app</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Semplix-1.1.5-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="mbzb5BmZ382M72LjSO9QpaeWs7vOYC09thSR46Vq2eFIouu5aDhxMO7IHjPFQYRHQmcucQpni1JVBXMKyw7HBw==" length="46833436" />
+    </item>
+    <item>
       <title>Semplix 1.1.4</title>
       <pubDate>Tue, 22 Dec 2026 15:23:54 +0100</pubDate>
       <sparkle:version>1.1.4</sparkle:version>
