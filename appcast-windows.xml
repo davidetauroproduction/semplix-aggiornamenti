@@ -3,6 +3,15 @@
   <channel>
     <title>Elplix per Windows</title>
     <item>
+      <title>Elplix 1.1.7</title>
+      <pubDate>Tue, 29 Dec 2026 19:54:25 +0100</pubDate>
+      <sparkle:version>1.1.7</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Calendario: l&#x27;evento aperto ora è una scheda ordinata, con cliente, luogo, soldi da incassare, lavoro collegato e note</li><li>Vedi subito quanto manca: «Fra 2 giorni», «Domani», «In corso»</li><li>Il numero del cliente apre WhatsApp con un clic, il luogo apre la mappa</li><li>Siti ed email scritti nelle note si aprono con un clic</li><li>Inviti: nell&#x27;evento vedi chi hai invitato e chi ha risposto</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Elplix-1.1.7-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="WHpL9HKZNXoS8iKAXgb3lSf6By+RaoneKvMeNMSWX+U++q3pr8LgB+rAdeX4Vr57X05LnLHupbrRXCB2gkmfBg==" length="47845135" />
+    </item>
+    <item>
       <title>Elplix 1.1.6</title>
       <pubDate>Tue, 29 Dec 2026 09:55:50 +0100</pubDate>
       <sparkle:version>1.1.6</sparkle:version>
