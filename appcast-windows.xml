@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Semplix per Windows</title>
+    <title>Elplix per Windows</title>
+    <item>
+      <title>Elplix 1.1.6</title>
+      <pubDate>Tue, 29 Dec 2026 09:55:50 +0100</pubDate>
+      <sparkle:version>1.1.6</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Semplix ora si chiama Elplix: nome e logo nuovi, i tuoi dati, l&#x27;accesso e il prezzo restano uguali</li><li>Biglix, il biglietto da visita che lavora: la tua pagina personale con servizi, foto, date libere e richieste di preventivo</li><li>Le richieste di Biglix diventano eventi con un clic, oppure arrivano direttamente al tuo cliente</li><li>Fidelity Card per i tuoi clienti: punti o timbri e premi (si accende dalle Impostazioni)</li><li>Contratti in PDF da firmare, anche senza preventivo</li><li>Avvisi delle nuove richieste con un suono di Elplix</li><li>Backup online: scegli la cartella in Dropbox e Google Drive</li><li>Apertura nuova, più veloce e sempre saltabile</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Elplix-1.1.6-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="sJlF2NBQS2zMAiOthTpaOWtZz37Tu09yb5b1vsSfv8Xwzy0hPn0bw902SoJpjyLVZROdf90Jh6ZJ+B+Wy0qrAA==" length="47832563" />
+    </item>
     <item>
       <title>Semplix 1.1.5</title>
       <pubDate>Wed, 23 Dec 2026 15:57:38 +0100</pubDate>
