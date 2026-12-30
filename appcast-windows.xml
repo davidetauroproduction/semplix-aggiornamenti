@@ -3,6 +3,15 @@
   <channel>
     <title>Elplix per Windows</title>
     <item>
+      <title>Elplix 1.1.8</title>
+      <pubDate>Wed, 30 Dec 2026 12:58:14 +0100</pubDate>
+      <sparkle:version>1.1.8</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Biglix ora si chiama MyLinx: la tua pagina con tutti i link</li><li>Il tuo indirizzo è più corto: elplix.com/ e il tuo nome</li><li>I link e i QR code che hai già condiviso continuano a funzionare</li><li>Il nome della pagina è più semplice: solo lettere e numeri</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Elplix-1.1.8-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="TeVeg2CmPI1icoUi0CD4WOykLH92bawuDsx1oKVOGZzs4zMF/MIdw4wcqIUXPkuKgctaAYjLLNhwOSZygKigBg==" length="47848990" />
+    </item>
+    <item>
       <title>Elplix 1.1.7</title>
       <pubDate>Tue, 29 Dec 2026 19:54:25 +0100</pubDate>
       <sparkle:version>1.1.7</sparkle:version>
