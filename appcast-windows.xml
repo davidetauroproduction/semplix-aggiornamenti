@@ -3,6 +3,15 @@
   <channel>
     <title>Elplix per Windows</title>
     <item>
+      <title>Elplix 1.1.9</title>
+      <pubDate>Wed, 30 Dec 2026 15:33:59 +0100</pubDate>
+      <sparkle:version>1.1.9</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Nuova registrazione: confermi la tua email scrivendo il codice di 6 cifre direttamente in Elplix</li><li>Se il codice non arriva puoi chiederne un altro, e se hai sbagliato email la correggi senza riscrivere tutto</li><li>Se l&#x27;email ha già un account, Elplix te lo dice subito</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Elplix-1.1.9-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="3zO3Ng+LWNnAgrKyhNcSfH4K86pHKAXTXFVlZL4nifZ70kqXNFtoKXISbLJPmter7nNvaoZE+ayAZlYqptdOCQ==" length="47854409" />
+    </item>
+    <item>
       <title>Elplix 1.1.8</title>
       <pubDate>Wed, 30 Dec 2026 12:58:14 +0100</pubDate>
       <sparkle:version>1.1.8</sparkle:version>
