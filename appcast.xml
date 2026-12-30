@@ -3,6 +3,22 @@
     <channel>
         <title>Semplix</title>
         <item>
+            <title>1.4.6</title>
+            <pubDate>Wed, 30 Dec 2026 18:05:11 +0100</pubDate>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>1.4.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Elplix Pro: in Piano e abbonamento vedi il prezzo giusto del tuo piano</li>
+<li>Passare da Base a Pro (e viceversa) è più veloce</li>
+<li>Tolte le scritte «in arrivo»: il Pro si può già attivare</li>
+<li>Pro annuale: lo sconto corretto è il 20%</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Elplix-1.4.6.dmg" length="9980133" type="application/octet-stream" sparkle:edSignature="583J9fjY5w0nutO+Vu9lMGLiSC21w1gBbwOO7DDYLuMGCCwVISQ3/haPYfisOc2YJrColff4Zi9QImn65vlFCg=="/>
+        </item>
+        <item>
             <title>1.4.5</title>
             <pubDate>Wed, 30 Dec 2026 15:39:15 +0100</pubDate>
             <sparkle:version>52</sparkle:version>
@@ -70,19 +86,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.4.2.dmg" length="8322016" type="application/octet-stream" sparkle:edSignature="QpASxO2QeRs9THrhtOUsmVWFrI1Em0RNdqxLnU3I0m+9BlfVGRpCAB9SzKU3UDIBVd5RVCXCzCZgugAkWjO5BA=="/>
-        </item>
-        <item>
-            <title>1.4.1</title>
-            <pubDate>Tue, 22 Dec 2026 15:29:12 +0100</pubDate>
-            <sparkle:version>48</sparkle:version>
-            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>I lavori nati da un evento compaiono già sulla fase «Evento svolto»: da lì li sposti tu su «In lavorazione». Piccole correzioni.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Semplix-1.4.1.dmg" length="7960828" type="application/octet-stream" sparkle:edSignature="jrOivhFSi/xVsFSduHEx7ja5vXHKVFmWQplrB9xthm0QY51UbCuLD4LYKZG3U8qESM9monIm8EGSbacgAq9bBw=="/>
         </item>
     </channel>
 </rss>
