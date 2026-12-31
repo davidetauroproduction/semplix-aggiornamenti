@@ -3,6 +3,15 @@
   <channel>
     <title>Elplix per Windows</title>
     <item>
+      <title>Elplix 1.2.1</title>
+      <pubDate>Thu, 31 Dec 2026 21:30:32 +0100</pubDate>
+      <sparkle:version>1.2.1</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Collaboratori: «Da pagare» mostra i compensi non pagati di tutti gli anni, dal più vecchio, con «Segna pagato» su ogni riga</li><li>Collaboratori: storico dei pagamenti mese per mese, con la data in cui hai pagato</li><li>Amici Elplix: tocca «gli devi» per aprire la persona e segnare i pagamenti</li><li>Elplix Pro: 50 GB in Elplix Cloud, invece di 5, per lavori, preventivi e contratti</li><li>Il mio account: lo spazio usato mostra quello del tuo piano</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/windows/Elplix-1.2.1-Setup.exe" sparkle:os="windows"
+                 sparkle:installerArguments="/S" type="application/octet-stream" sparkle:edSignature="8b2UfDqzMTUf8rgaVaQH8/f41i0yFjD2oajZ0ej8uKeyMhUNdO9bDsyC/izJMrZ6LX6zM8Uc70w8ZAWnr4puAA==" length="47869594" />
+    </item>
+    <item>
       <title>Elplix 1.2.0</title>
       <pubDate>Wed, 30 Dec 2026 18:14:47 +0100</pubDate>
       <sparkle:version>1.2.0</sparkle:version>
