@@ -5,15 +5,15 @@
         <item>
             <title>1.4.6</title>
             <pubDate>Wed, 30 Dec 2026 18:05:11 +0100</pubDate>
-            <sparkle:version>54</sparkle:version>
+            <sparkle:version>55</sparkle:version>
             <sparkle:shortVersionString>1.4.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>Collaboratori: in alto «Da pagare» con tutti i compensi ancora da dare, anche degli anni passati, e un pulsante «Segna pagato» per ognuno. Sotto, lo storico dei pagamenti mese per mese. Un lavoro chiuso resta da pagare finché non confermi tu. Amici Elplix: cliccando «gli devi» si apre la pagina del collaboratore.</li>
+<li>Elplix Pro ora ha 50 GB in Elplix Cloud invece di 5. Il cloud salva da solo quello che crei in Elplix: lavori, preventivi, contratti e clienti. In Il mio account vedi lo spazio del tuo piano. Collaboratori: lo storico mette ogni pagamento nell'anno in cui l'hai fatto. «Da pagare» raccoglie i compensi di tutti gli anni e ognuno ha «Segna pagato». In Amici Elplix, «gli devi» apre la pagina del collaboratore.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Elplix-1.4.6.dmg" length="10004202" type="application/octet-stream" sparkle:edSignature="ebhMx5rPO20OTVG140FkLqIkxOuezz+Fx3riH0yD4O0EI6qgY7uU1fjLOmaiHCYn8/w5S46Ai5cK801PpL8jDw=="/>
+            <enclosure url="https://raw.githubusercontent.com/davidetauroproduction/semplix-aggiornamenti/main/Elplix-1.4.6.dmg" length="10005451" type="application/octet-stream" sparkle:edSignature="fhYUHtaTD2UUiUXk4g59O85b1/KeQyLD5mjPLgdGENDbM17m5j1ONaZQW+g4+rE9c823mekCnJLnLY3+6ojwDw=="/>
         </item>
         <item>
             <title>1.4.5</title>
